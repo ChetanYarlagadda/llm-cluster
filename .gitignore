@@ -1,0 +1,7 @@
+# Model weights are multi-GB; download them per models/README.txt
+models/*
+!models/README.txt
+
+*.log
+.DS_Store
+Thumbs.db
