@@ -1,4 +1,26 @@
-# Two-laptop LLM cluster — Kali + Windows
+<!-- header:start -->
+<div align="center">
+
+<img src=".github/assets/banner.png" alt="Two laptops pooled to run one larger model Scripts that split one llama.cpp model across a Windows and a Kali Linux laptop over Ethernet." width="100%">
+
+<br>
+
+![engine: llama.cpp RPC](https://img.shields.io/badge/engine-llama.cpp_RPC-1b1b1f?style=flat-square)
+![GPU: CUDA](https://img.shields.io/badge/GPU-CUDA-1b1b1f?style=flat-square)
+![scripts: PowerShell + Bash](https://img.shields.io/badge/scripts-PowerShell_%2B_Bash-1b1b1f?style=flat-square)
+![API: OpenAI-compatible](https://img.shields.io/badge/API-OpenAI--compatible-1b1b1f?style=flat-square)
+[![license: MIT](https://img.shields.io/badge/license-MIT-1b1b1f?style=flat-square)](LICENSE)
+
+**[This build](#this-build)** · **[Set expectations first](#set-expectations-first)** · **[Picking a model](#picking-a-model)** · **[Troubleshooting](#troubleshooting)**
+
+</div>
+<!-- header:end -->
+
+## What this is
+
+Some AI language models are too large for the graphics memory of one laptop. This project joins two laptops with a network cable so they share memory and run a single model together, with a chat page and an API on top.
+
+It is a **working setup on real hardware**, with scripts for both machines, live memory monitoring and a troubleshooting guide. It is also honest about the cost: splitting a model this way is **slower than one GPU**, so it only pays off when the model cannot fit otherwise.
 
 Pool the memory of both laptops so you can run a single model that neither
 machine fits on its own. Built on **llama.cpp's RPC backend**, which is the
@@ -383,3 +405,9 @@ predictable choice — but exo is worth a look if the RPC route frustrates you.
 - [Multi-GPU and Distributed Inference — DeepWiki](https://deepwiki.com/ggml-org/llama.cpp/8.4-multi-gpu-and-distributed-inference)
 - [llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases)
 - [exo](https://github.com/exo-explore/exo)
+
+---
+
+<div align="center">
+<sub>Built by <a href="https://chetansaiyarlagadda.com">Chetan Sai Yarlagadda</a> · <a href="https://github.com/ChetanYarlagadda">more projects</a></sub>
+</div>
